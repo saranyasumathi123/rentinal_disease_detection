@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+retinal_env/
+retinal_app/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - do not upload
+data/
+*.zip
+
+# Model checkpoints - large files
+models/*.pth
+models/*.pt
+models/*.pkl
+
+# Python environment
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp

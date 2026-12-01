@@ -1,0 +1,6 @@
+model,test_accuracy,macro_f1_score
+DenseNet121,82.5,0.8254
+VGG16,82.3,0.8238
+MobileNetV2,80.1,0.7992
+ResNet18,76.5,0.7642
+Balanced Custom CNN,67.1,0.6469
